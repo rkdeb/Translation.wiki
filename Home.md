@@ -1,1 +1,1 @@
-Welcome to the Translation For Magento 2
+Welcome to the translation For Magento 2
